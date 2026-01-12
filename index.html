@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonBot | The Ultimate Discord Bot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        
+        body { 
+            background-color: #0f172a; 
+            color: white; 
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-primary {
+            background: #3b82f6;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter">NEON<span class="text-blue-500">BOT</span></div>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-gray-400">
+                <a href="#home" class="hover:text-white transition">Home</a>
+                <a href="#features" class="hover:text-white transition">Features</a>
+                <a href="#commands" class="hover:text-white transition">Commands</a>
+                <a href="#" class="hover:text-white transition">Premium</a>
+            </div>
+
+            <a href="YOUR_DISCORD_OAUTH_LINK_HERE" class="btn-primary px-6 py-2 rounded-lg font-bold flex items-center">
+                <i class="fab fa-discord mr-2"></i> Login
+            </a>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-6xl md:text-8xl font-extrabold mb-6 leading-tight">
+                Manage your server <br><span class="gradient-text">like a Pro.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+                The most advanced moderation, leveling, and music bot for Discord. Trusted by over 500+ community leaders.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <button class="btn-primary px-10 py-4 rounded-xl text-lg font-bold">
+                    Invite NeonBot
+                </button>
+                <a href="#commands" class="glass px-10 py-4 rounded-xl text-lg font-bold hover:bg-white/10 transition">
+                    View Commands
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-4 mb-32">
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-blue-500">500k+</div>
+            <div class="text-gray-500 text-sm font-semibold uppercase">Users</div>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-purple-500">1.2k+</div>
+            <div class="text-gray-500 text-sm font-semibold uppercase">Servers</div>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-green-500">99.9%</div>
+            <div class="text-gray-500 text-sm font-semibold uppercase">Uptime</div>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-red-500">75+</div>
+            <div class="text-gray-500 text-sm font-semibold uppercase">Commands</div>
+        </div>
+    </div>
+
+    <section id="features" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-bold text-center mb-16">Powerful <span class="text-blue-500">Features</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass p-10 rounded-3xl group hover:border-blue-500 transition-all duration-500">
+                <i class="fas fa-shield-alt text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Auto-Moderation</h3>
+                <p class="text-gray-400 leading-relaxed">Protect your server from spam, bad words, and raids with our intelligent AI filters.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl group hover:border-purple-500 transition-all duration-500">
+                <i class="fas fa-chart-bar text-4xl text-purple-500 mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Leveling System</h3>
+                <p class="text-gray-400 leading-relaxed">Reward active members with XP, levels, and custom rank cards that users love.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl group hover:border-green-500 transition-all duration-500">
+                <i class="fas fa-music text-4xl text-green-500 mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Crystal Clear Music</h3>
+                <p class="text-gray-400 leading-relaxed">High-quality audio streaming with zero lag for your community voice channels.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="commands" class="max-w-5xl mx-auto px-6 py-20">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">Explore <span class="text-blue-500">Commands</span></h2>
+            <div class="relative max-w-lg mx-auto mt-8">
+                <i class="fas fa-search absolute left-4 top-4 text-gray-500"></i>
+                <input type="text" id="cmdInput" onkeyup="filterCommands()" placeholder="Try searching 'music' or 'ban'..." class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-12 pr-4 focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+            </div>
+        </div>
+
+        <div class="glass rounded-3xl overflow-hidden shadow-2xl">
+            <table class="w-full text-left" id="cmdTable">
+                <thead class="bg-white/5">
+                    <tr>
+                        <th class="p-6 text-gray-300 font-semibold uppercase text-xs tracking-wider">Command</th>
+                        <th class="p-6 text-gray-300 font-semibold uppercase text-xs tracking-wider">Description</th>
+                        <th class="p-6 text-gray-300 font-semibold uppercase text-xs tracking-wider text-right">Category</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-white/5">
+                    <tr class="cmd-row hover:bg-white/5 transition">
+                        <td class="p-6 font-mono text-blue-400">/ban</td>
+                        <td class="p-6 text-gray-400 text-sm">Bans a user from the server permanently.</td>
+                        <td class="p-6 text-right"><span class="bg-red-500/20 text-red-500 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Admin</span></td>
+                    </tr>
+                    <tr class="cmd-row hover:bg-white/5 transition">
+                        <td class="p-6 font-mono text-blue-400">/play</td>
+                        <td class="p-6 text-gray-400 text-sm">Plays a song or playlist in your voice channel.</td>
+                        <td class="p-6 text-right"><span class="bg-green-500/20 text-green-500 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Music</span></td>
+                    </tr>
+                    <tr class="cmd-row hover:bg-white/5 transition">
+                        <td class="p-6 font-mono text-blue-400">/rank</td>
+                        <td class="p-6 text-gray-400 text-sm">Check your current XP and level progress.</td>
+                        <td class="p-6 text-right"><span class="bg-purple-500/20 text-purple-500 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Levels</span></td>
+                    </tr>
+                    <tr class="cmd-row hover:bg-white/5 transition">
+                        <td class="p-6 font-mono text-blue-400">/warn</td>
+                        <td class="p-6 text-gray-400 text-sm">Gives a warning to a member and logs it.</td>
+                        <td class="p-6 text-right"><span class="bg-red-500/20 text-red-500 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Admin</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="bg-black/50 border-t border-white/5 py-16">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div class="mb-8 md:mb-0">
+                <div class="text-3xl font-bold mb-2 uppercase tracking-widest">NeonBot</div>
+                <p class="text-gray-500 text-sm">© 2026 NeonBot Development. Not affiliated with Discord Inc.</p>
+            </div>
+            <div class="flex space-x-6 text-2xl text-gray-400">
+                <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-discord"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function filterCommands() {
+            let input = document.getElementById('cmdInput').value.toLowerCase();
+            let rows = document.getElementsByClassName('cmd-row');
+            for (let i = 0; i < rows.length; i++) {
+                let content = rows[i].innerText.toLowerCase();
+                rows[i].style.display = content.includes(input) ? "" : "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
